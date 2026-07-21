@@ -1,0 +1,26 @@
+name: FreeResidence
+version: "${version}"
+main: com.minemc.FreeResidence.FreeResidence
+api-version: "1.21"
+depend:
+  - Residence
+softdepend: []
+author: baqiwenye
+description: 给新手玩家一个免费领地
+
+commands:
+  freeres:
+    description: 领取免费领地 / 管理员指令
+    usage: /<command> [give <player>|reload]
+    aliases:
+      - freeclaim
+      - freec
+      - fres
+
+permissions:
+  freeresidence.use:
+    description: 允许使用免费领地功能
+    default: true
+  freeresidence.admin:
+    description: 管理员权限 - 发放道具/重载配置
+    default: op

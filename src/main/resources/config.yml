@@ -1,0 +1,46 @@
+# ==========================================
+# FreeResidence - 免费新手领地 配置文件
+# ==========================================
+
+# 免费领地的尺寸 (长 x 高 x 宽，单位: 方块)
+residence-size:
+  x: 10
+  y: 10
+  z: 10
+
+# 禁用免费领地的世界列表
+disabled-worlds:
+  - world_nether
+  - world_the_end
+
+# 白名单模式: 如果列表不为空，则只有这些世界允许使用
+# 留空表示 "除禁用世界外全部允许"
+enabled-worlds: []
+
+# -------- 物品设置 --------
+claim-item:
+  # 物品材质: https://jd.papermc.io/paper/1.21.1/org/bukkit/Material.html
+  material: GOLDEN_SHOVEL
+  # 自定义名称 (支持颜色代码 &)
+  name: "&6&l免费领地券 &7(右键使用)"
+  # 自定义 Lore
+  lore:
+    - "&7右键点击地面使用"
+    - "&7在脚下生成一个 &e10x10x10 &7的免费领地"
+  # 使用后是否消耗物品
+  consume: true
+
+# -------- 消息配置 (支持颜色代码 &) --------
+messages:
+  prefix: "&8[&6免费领地&8] &r"
+  already-claimed: "&c你已经领取过免费领地了，每个玩家限领一次！"
+  world-disabled: "&c这个世界不允许使用免费领地！"
+  residence-limit-reached: "&c你的领地数量已达上限，无法创建新领地！物品已返还。"
+  claim-success: "&a成功创建领地 &e{name} &a！范围: &e{size}x{size}x{size}"
+  claim-failed: "&c领地创建失败！可能与其他领地重叠或空间不足。物品已返还。"
+  item-received: "&a你收到了一张 &e{item} &a！右键点击使用。"
+  item-given: "&a已将免费领地券交给 &e{player}"
+  no-permission: "&c你没有权限使用此功能！"
+  player-not-found: "&c找不到玩家 &e{player}"
+  config-reloaded: "&a配置文件已重新加载！"
+  item-not-allowed: "&c物品领取模式未启用，请使用命令 &e/freeres"
