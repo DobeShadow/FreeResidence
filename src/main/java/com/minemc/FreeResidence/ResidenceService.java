@@ -80,8 +80,8 @@ public class ResidenceService {
                     Math.max(loc1.getY(), loc2.getY()),
                     Math.max(loc1.getZ(), loc2.getZ()));
 
-            // 使用 Residence API: addResidence(Player, String resName, Location loc1, Location loc2, boolean resadmin)
-            return residenceAPI.addResidence(player, resName, min, max, false);
+            // resadmin=true 以管理员身份创建，绕过Residence的经济扣费
+            return residenceAPI.addResidence(player, resName, min, max, true);
         } catch (Exception e) {
             e.printStackTrace();
             return false;

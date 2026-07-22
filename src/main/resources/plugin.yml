@@ -1,5 +1,5 @@
 name: FreeResidence
-version: "${version}"
+version: "1.0.0"
 main: com.minemc.FreeResidence.FreeResidence
 api-version: "1.21"
 depend:

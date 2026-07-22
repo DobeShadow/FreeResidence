@@ -1,30 +1,5 @@
-# Build outputs
-build/
-out/
 target/
-
-# Gradle
+*.jar
+build/
 .gradle/
-!gradle/wrapper/gradle-wrapper.jar
-!gradle/wrapper/gradle-wrapper.properties
-
-# IDE
-.idea/
-*.iml
-.vscode/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Local libs (Residence jar copy)
-lib/
-
-# Gradle wrapper scripts (auto-generated)
-gradlew
-gradlew.bat
-
-# Misc
-*.log
+dependency-reduced-pom.xml
